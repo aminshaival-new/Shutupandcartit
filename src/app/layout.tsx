@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} antialiased bg-[#050505] text-white`}>
+      <body className={`${inter.variable} antialiased bg-[#FAFAF8] text-[#0A0A0A]`}>
         <Header />
         <main>{children}</main>
         <Footer />

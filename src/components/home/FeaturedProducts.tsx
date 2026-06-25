@@ -22,11 +22,11 @@ export function FeaturedProducts() {
             <Flame className="w-5 h-5 text-[#FF6B35]" />
             <span className="text-sm font-semibold text-[#FF6B35] uppercase tracking-widest">Staff Picks</span>
           </div>
-          <h2 className="text-4xl font-black text-white leading-tight">
+          <h2 className="text-4xl font-black text-[#0A0A0A] leading-tight">
             Products We Can&apos;t Stop{" "}
             <span className="text-gradient">Raving About</span>
           </h2>
-          <p className="text-[#9CA3AF] mt-2 text-lg">Tested, reviewed, and obsessed over by our team.</p>
+          <p className="text-[#6B7280] mt-2 text-lg">Tested, reviewed, and obsessed over by our team.</p>
         </motion.div>
 
         <motion.div

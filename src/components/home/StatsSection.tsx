@@ -52,10 +52,10 @@ function StatCard({ icon: Icon, value, label, prefix = "", suffix = "", color, d
       >
         <Icon className="w-7 h-7" style={{ color }} />
       </div>
-      <div className="text-3xl font-black text-white mb-1">
+      <div className="text-3xl font-black text-[#0A0A0A] mb-1">
         {prefix}{formatNumber(count)}{suffix}
       </div>
-      <p className="text-sm text-[#9CA3AF] font-medium">{label}</p>
+      <p className="text-sm text-[#6B7280] font-medium">{label}</p>
     </motion.div>
   );
 }
@@ -81,7 +81,7 @@ export function StatsSection() {
         className="text-center mb-12"
       >
         <span className="text-sm font-semibold text-[#FF6B35] uppercase tracking-widest mb-3 block">Why Trust Us</span>
-        <h2 className="text-4xl font-black text-white">
+        <h2 className="text-4xl font-black text-[#0A0A0A]">
           The Numbers Don&apos;t{" "}
           <span className="text-gradient">Lie</span>
         </h2>

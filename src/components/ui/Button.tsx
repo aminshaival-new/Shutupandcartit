@@ -13,14 +13,14 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant = "primary", size = "md", loading, icon, iconPosition = "left", children, disabled, ...props }, ref) => {
-    const base = "inline-flex items-center justify-center gap-2 font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35] focus-visible:ring-offset-2 focus-visible:ring-offset-[#050505] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer select-none relative overflow-hidden";
+    const base = "inline-flex items-center justify-center gap-2 font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FAFAF8] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer select-none relative overflow-hidden";
 
     const variants = {
-      primary: "bg-gradient-to-r from-[#FF6B35] to-[#FF9F43] text-white rounded-[10px] hover:shadow-[0_0_30px_rgba(255,107,53,0.4)] hover:scale-[1.02] active:scale-[0.98]",
-      secondary: "bg-[#141414] text-white border border-[rgba(255,255,255,0.1)] rounded-[10px] hover:bg-[#1a1a1a] hover:border-[rgba(255,107,53,0.3)] active:scale-[0.98]",
-      ghost: "text-white hover:bg-white/5 rounded-[10px] active:scale-[0.98]",
-      outline: "border border-[rgba(255,107,53,0.5)] text-[#FF6B35] rounded-[10px] hover:bg-[rgba(255,107,53,0.1)] active:scale-[0.98]",
-      danger: "bg-red-600 text-white rounded-[10px] hover:bg-red-500 active:scale-[0.98]",
+      primary: "bg-gradient-to-r from-[#FF6B35] to-[#FF9F43] text-white rounded-[10px] hover:shadow-[0_0_28px_rgba(255,107,53,0.4)] hover:scale-[1.02] active:scale-[0.98]",
+      secondary: "bg-white text-[#0A0A0A] border border-[rgba(0,0,0,0.12)] rounded-[10px] hover:bg-[#F8F7F5] hover:border-[rgba(255,107,53,0.3)] shadow-sm active:scale-[0.98]",
+      ghost: "text-[#0A0A0A] hover:bg-black/6 rounded-[10px] active:scale-[0.98]",
+      outline: "border border-[rgba(255,107,53,0.45)] text-[#FF6B35] rounded-[10px] hover:bg-[rgba(255,107,53,0.08)] active:scale-[0.98]",
+      danger: "bg-red-500 text-white rounded-[10px] hover:bg-red-400 active:scale-[0.98]",
     };
 
     const sizes = {

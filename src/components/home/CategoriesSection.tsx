@@ -14,11 +14,11 @@ export function CategoriesSection() {
         className="text-center mb-12"
       >
         <span className="text-sm font-semibold text-[#FF6B35] uppercase tracking-widest mb-3 block">Browse by Category</span>
-        <h2 className="text-4xl font-black text-white">
+        <h2 className="text-4xl font-black text-[#0A0A0A]">
           Whatever You Need,{" "}
           <span className="text-gradient">We&apos;ve Got It</span>
         </h2>
-        <p className="text-[#9CA3AF] mt-3 text-lg max-w-2xl mx-auto">
+        <p className="text-[#6B7280] mt-3 text-lg max-w-2xl mx-auto">
           From the latest tech to the best fitness gear—curated across 10 categories.
         </p>
       </motion.div>
@@ -34,7 +34,7 @@ export function CategoriesSection() {
           >
             <Link
               href={`/products?category=${cat.slug}`}
-              className="group flex flex-col items-center gap-3 p-5 glass-card rounded-2xl hover:border-[rgba(255,107,53,0.3)] transition-all duration-300 hover:shadow-[0_8px_32px_rgba(0,0,0,0.4)] hover:-translate-y-1"
+              className="group flex flex-col items-center gap-3 p-5 glass-card rounded-2xl hover:border-[rgba(255,107,53,0.25)] transition-all duration-300 hover:shadow-[0_12px_36px_rgba(0,0,0,0.10)] hover:-translate-y-1"
             >
               <div
                 className="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:scale-110 transition-transform duration-300"
@@ -43,8 +43,8 @@ export function CategoriesSection() {
                 {cat.icon}
               </div>
               <div className="text-center">
-                <p className="text-sm font-semibold text-white group-hover:text-[#FF9F43] transition-colors">{cat.name}</p>
-                <p className="text-xs text-[#9CA3AF] mt-0.5">{cat.product_count} products</p>
+                <p className="text-sm font-semibold text-[#0A0A0A] group-hover:text-[#FF6B35] transition-colors">{cat.name}</p>
+                <p className="text-xs text-[#6B7280] mt-0.5">{cat.product_count} products</p>
               </div>
             </Link>
           </motion.div>
