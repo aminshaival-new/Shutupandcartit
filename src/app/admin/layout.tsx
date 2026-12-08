@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  LayoutDashboard, Package, Tag, FileText, Users, Mail,
-  BarChart3, Settings, Zap, LogOut, ChevronRight, Image
+  LayoutDashboard, Package, FileText, Users, Mail,
+  BarChart3, Settings, Zap, LogOut, ChevronRight, Image, ExternalLink
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -22,16 +22,17 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   const pathname = usePathname();
 
   return (
-    <div className="flex min-h-screen bg-[#050505] pt-16">
+    <div className="flex min-h-screen bg-[#F5F4F2] pt-16">
       {/* Sidebar */}
-      <aside className="w-60 shrink-0 border-r border-[rgba(255,255,255,0.06)] bg-[#080808] fixed top-16 bottom-0 left-0 overflow-y-auto z-30">
+      <aside className="w-60 shrink-0 border-r border-black/8 bg-white fixed top-16 bottom-0 left-0 overflow-y-auto z-30 shadow-[1px_0_12px_rgba(0,0,0,0.04)]">
         <div className="p-4">
-          <div className="flex items-center gap-2 px-3 py-2 mb-4">
-            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#FF6B35] to-[#FF9F43] flex items-center justify-center">
+          {/* Brand */}
+          <div className="flex items-center gap-2.5 px-3 py-2.5 mb-5 rounded-xl bg-[#FAFAF8] border border-black/5">
+            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#FF6B35] to-[#FF9F43] flex items-center justify-center shadow-[0_0_12px_rgba(255,107,53,0.3)]">
               <Zap className="w-4 h-4 text-white" />
             </div>
             <div>
-              <p className="text-xs font-bold text-white">SUACI Admin</p>
+              <p className="text-xs font-bold text-[#0A0A0A]">SUACI Admin</p>
               <p className="text-[10px] text-[#9CA3AF]">Control Panel</p>
             </div>
           </div>
@@ -46,22 +47,29 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                   className={cn(
                     "flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all group",
                     isActive
-                      ? "bg-[rgba(255,107,53,0.15)] border border-[rgba(255,107,53,0.2)] text-[#FF6B35]"
-                      : "text-[#9CA3AF] hover:text-white hover:bg-white/5"
+                      ? "bg-[rgba(255,107,53,0.08)] border border-[rgba(255,107,53,0.18)] text-[#FF6B35]"
+                      : "text-[#6B7280] hover:text-[#0A0A0A] hover:bg-black/5"
                   )}
                 >
-                  <item.icon className={cn("w-4 h-4 shrink-0", isActive ? "text-[#FF6B35]" : "text-[#9CA3AF] group-hover:text-white")} />
+                  <item.icon className={cn("w-4 h-4 shrink-0", isActive ? "text-[#FF6B35]" : "text-[#9CA3AF] group-hover:text-[#6B7280]")} />
                   {item.label}
-                  {isActive && <ChevronRight className="w-3.5 h-3.5 ml-auto" />}
+                  {isActive && <ChevronRight className="w-3.5 h-3.5 ml-auto text-[#FF6B35]/60" />}
                 </Link>
               );
             })}
           </nav>
 
-          <div className="mt-6 pt-6 border-t border-[rgba(255,255,255,0.06)]">
+          <div className="mt-6 pt-5 border-t border-black/6 space-y-0.5">
             <Link
               href="/"
-              className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-[#9CA3AF] hover:text-white hover:bg-white/5 transition-all"
+              className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-[#6B7280] hover:text-[#0A0A0A] hover:bg-black/5 transition-all"
+            >
+              <ExternalLink className="w-4 h-4" />
+              View Site
+            </Link>
+            <Link
+              href="/"
+              className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-[#6B7280] hover:text-[#0A0A0A] hover:bg-black/5 transition-all"
             >
               <LogOut className="w-4 h-4" />
               Exit Admin
